@@ -1,0 +1,6 @@
+@BookSTore.APIO_HostAddress = http://localhost:5209
+
+GET {{BookSTore.APIO_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
